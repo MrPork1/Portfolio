@@ -33,7 +33,7 @@ const About = () => {
           <a href="mailto:seankel@comcast.net" className={`${helvLightReg.className} text-blue-600 hover:underline m-5`}>seankel@comcast.net</a>
           <a href="https://www.linkedin.com/in/sean-kelly-382886221" target="_blank" className={`${helvLightReg.className} text-blue-600 hover:underline m-5`}>Linkedin</a>
           <a href="https://github.com/MrPork1" target="_blank" className={`${helvLightReg.className} text-blue-600 hover:underline m-5`}>Github</a>
-          <a href="./SeanKelly_Resume_Bachelors.pdf" download className={`${helvLightReg.className} text-blue-600 hover:underline m-5`}>Resume</a>
+          <a href="./SeanKelly_Resume_SoftwareDevelopment.pdf" download className={`${helvLightReg.className} text-blue-600 hover:underline m-5`}>Resume</a>
         </div>
         <div className="flex flex-wrap">
           <Button title="Education" onPress={"#education"} />

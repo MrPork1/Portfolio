@@ -17,7 +17,28 @@ const ProjectsPage = () => {
         </div>
       </div>
     </div>
-    <div id="androidstudioskotlin">
+    <div id="envko">
+      <div className="flex items-center justify-center">
+        <div className="w-[100%] md:w-[23.5%] text-center">
+          <a href="https://www.consumerdirectwa.com/events/" target="_blank" className={`${myFont.className} text-[20px] font-bold underline`}>Custom Event Calendar</a>
+          <ul className="text-left list-disc mt-5 ml-10 md:ml-0 mr-5 md:mr-0">
+            <li className="text-[17px]">Solutioned, built, and maintained the backend of a custom event calendar on top of a SaaS platform using React, TypeScript, along with JavaScript serverless functions with internal APIs.</li>
+            <li className="text-[17px]">Includes a backend user interface for internal employees to manage the events on the calendar, including managing the signed up users.</li>
+          </ul>
+        </div>
+      </div>
+      <div className="flex justify-center mt-5">
+          <div>
+            <img src="/consumerdirectcarenetwork/picture1.png" width={750}></img>
+        </div>
+      </div>
+      <div className="flex justify-center mt-5 mb-20">
+        <div className="bg-[#074151] text-white px-4 py-2 text-[14px] tracking-[0.2em] mr-5 ">React</div>
+        <div className="bg-[#074151] text-white px-8 py-2 text-[14px] tracking-[0.2em] mr-5 ">TypeScript</div>
+        <div className="bg-[#074151] text-white px-8 py-2 text-[14px] tracking-[0.2em] ">Serverless functions</div>
+      </div>
+    </div>
+    <div id="envko">
       <div className="flex items-center justify-center mt-5">
         <div className="w-[100%] md:w-[45%] text-center">
           <p className={`${myFont.className} text-[20px] font-bold`}>envko - React Native, Mobile iOS App (Published to the Apple Store)</p>

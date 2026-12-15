@@ -20,8 +20,29 @@ const WorkExperience = () => {
                 <div className="-ml-[6px] mr-3 h-[11px] w-[11px] rounded-full bg-black dark:bg-neutral-500"></div>
                 <div className="md:relative md:right-[350px]">
                   <p>Consumer Direct Care Network</p>
+                  <p>Application Administrator II</p>
+                  <p>October 2025 - Present</p>
+                </div>
+              </div>
+              <div className="mb-6 mt-[30px] mr-5 md:mr-0 md:ml-4 md:w-4/5 md:mt-[-49px]">
+                <h4 className="text-[16px]">
+                  <ul className="ml-10 md:ml-20 list-disc leading-7">
+                    <li>Administrated business critical applications that many departments rely on daily.</li>
+                    <li>Solutioned, built, and maintained a custom calendar integration on top of a SaaS platform using React and TypeScript, along with JavaScript serverless functions with third-party APIs.</li>
+                    <li>Created and maintained team documentation in the form of SOPs to help coworkers complete complex tasks.</li>
+                    <li>Built and maintained WordPress websites using knowledge of HTML, CSS, and JavaScript.</li>
+                    <li>Utilized AI tooling to enhance and speed up development time.</li>
+                  </ul>
+                </h4>
+              </div>
+            </li>
+            <li>
+              <div className="flex-start flex items-center pt-3">
+                <div className="-ml-[6px] mr-3 h-[11px] w-[11px] rounded-full bg-black dark:bg-neutral-500"></div>
+                <div className="md:relative md:right-[350px]">
+                  <p>Consumer Direct Care Network</p>
                   <p>IT Service Desk Analyst II</p>
-                  <p>January 2024 - Present</p>
+                  <p>January 2024 - October 2025</p>
                 </div>
               </div>
               <div className="mb-6 mt-[30px] mr-5 md:mr-0 md:ml-4 md:w-4/5 md:mt-[-49px]">
